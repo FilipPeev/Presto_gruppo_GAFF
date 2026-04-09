@@ -1,0 +1,50 @@
+[
+    {
+        "categoria": "abbigliamento",
+        "foto": "/storage/media/abbigliamento.webp"
+    },
+    {
+        "categoria": "arte",
+        "foto": "/storage/media/arte.webp"
+    },
+    {
+        "categoria": "cucina",
+        "foto": "/storage/media/cucina.webp"
+    },
+    {
+        "categoria": "intrattenimento",
+        "foto": "/storage/media/intrattenimento.webp"
+    },
+    {
+        "categoria": "libri",
+        "foto": "/storage/media/libri.webp"
+    },
+    {
+        "categoria": "musica",
+        "foto": "/storage/media/musica.webp"
+    },
+    {
+        "categoria": "salute",
+        "foto": "/storage/media/salute.webp"
+    },
+    {
+        "categoria": "scienza",
+        "foto": "/storage/media/scienza.webp"
+    },
+    {
+        "categoria": "sport",
+        "foto": "/storage/media/sport.webp"
+    },
+    {
+        "categoria": "tecnologia",
+        "foto": "/storage/media/tecnologia.webp"
+    },
+    {
+        "categoria": "viaggi",
+        "foto": "/storage/media/viaggi.webp"
+    },
+    {
+        "categoria": "videogiochi",
+        "foto": "/storage/media/videogiochi.webp"
+    }
+]
